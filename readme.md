@@ -24,7 +24,7 @@ Este projeto tem como objetivo:
 
 ## 📸 Imagens
 
-![screenshot](joguinho.png)
+![screenshot](images/joguinho.png)
 
 ## 🚀 Como executar
 
